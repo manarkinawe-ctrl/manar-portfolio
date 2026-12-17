@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title data-i18n="meta.title">منار | مصممة جرافيك ومسؤولة تسويق سوشيال ميديا</title>
+  <meta name="description" content="بورتفوليو منار - تصميم الجرافيك، الهوية البصرية، وإدارة حملات السوشيال ميديا." />
+
+  <!-- Google Fonts: Changa & Cairo (Arabic) + Syne & Plus Jakarta Sans (English) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Changa:wght@700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Syne:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- RemixIcon -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.6.0/fonts/remixicon.css"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <!-- Ambient Background Layers -->
+  <div class="bg-canvas" aria-hidden="true">
+    <div class="bg-orb bg-orb--1"></div>
+    <div class="bg-orb bg-orb--2"></div>
+    <div class="bg-orb bg-orb--3"></div>
+    <div class="bg-grid"></div>
+  </div>
+
+  <!-- Custom Cursor (Desktop Pointer Only) -->
+  <div class="cursor" aria-hidden="true"></div>
+
+  <!-- ================= HEADER ================= -->
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#home" class="nav__logo">
+        <span class="nav__logo-avatar">
+          <img src="assets/img/manar-portrait.jpg" alt="Manar Mostafa" id="nav-avatar-img" />
+        </span>
+        <span class="nav__logo-text" data-i18n="brand.name">منار</span>
+      </a>
+
+      <div class="nav__menu" id="nav-menu">
+        <ul class="nav__list">
+          <li><a href="#about" class="nav__link" data-i18n="nav.about">نبذة عني</a></li>
+          <li><a href="#projects" class="nav__link" data-i18n="nav.projects">الأعمال</a></li>
+          <li><a href="#results" class="nav__link" data-i18n="nav.results">النتائج والمحتوى</a></li>
+          <li><a href="#experience" class="nav__link" data-i18n="nav.experience">الخبرات</a></li>
+          <li><a href="#services" class="nav__link" data-i18n="nav.services">الخدمات</a></li>
+          <li><a href="#contact" class="nav__link" data-i18n="nav.contact">تواصل معي</a></li>
+        </ul>
+
+        <button class="nav__close" id="nav-close" aria-label="Close menu">
+          <i class="ri-close-line"></i>
+        </button>
+      </div>
+
+      <div class="nav__actions">
+        <!-- Quick Open CV PDF -->
+        <a
+          href="assets/docs/Manar_Mostafa_CV.pdf"
+          target="_blank"
+          rel="noopener"
+          class="control-pill control-pill--cv"
+          aria-label="Open CV PDF"
+          title="CV (PDF)"
+        >
+          <i class="ri-file-pdf-2-line"></i>
+          <span data-i18n="nav.cv">CV</span>
+        </a>
+
+        <!-- Language Toggle -->
+        <button
+          class="control-pill"
+          id="lang-toggle"
+          type="button"
+          aria-label="Switch language"
+          title="Switch Language"
+        >
+          <i class="ri-translate-2"></i>
+          <span id="lang-label">EN</span>
+        </button>
+
+        <!-- Theme Toggle -->
+        <button
+          class="control-pill control-pill--icon"
+          id="theme-toggle"
+          type="button"
+          aria-label="Toggle theme"
+          title="Toggle Dark / Light Mode"
+        >
+          <i class="ri-sun-line" id="theme-icon"></i>
+        </button>
+
+        <!-- Mobile Menu Toggle -->
+        <button class="nav__toggle" id="nav-toggle" type="button" aria-label="Open menu">
+          <i class="ri-menu-4-line"></i>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ================= MAIN ================= -->
+  <main class="main">
+    <!-- ========== HERO SECTION ========== -->
+    <section class="home section" id="home">
+      <div class="home__container container">
+        <div class="home__grid">
+          <!-- Intro Side -->
+          <div class="home__data reveal">
+            <span class="home__eyebrow">
+              <span class="status-dot"></span>
+              <span data-i18n="hero.availability">متاحة لمشاريع العمل الحر والتعاون</span>
+            </span>
+
+            <p class="home__greeting" data-i18n="hero.greeting">أهلاً، أنا</p>
+            <h1 class="home__name" data-i18n="hero.name">منار مصطفى</h1>
+
+            <div class="home__roles">
+              <span class="home__role-primary" data-i18n="hero.role1">مصممة جرافيك</span>
+              <span class="home__role-amp">&amp;</span>
+              <span class="home__role-secondary" data-i18n="hero.role2">إدارة صفحات السوشيال ميديا</span>
+            </div>
+
+            <p class="home__summary" data-i18n="hero.summary">
+              أحوّل أفكار البراندات إلى هويات وتصاميم بصرية لافتة، وأدير صفحات السوشيال ميديا بمحتوى بصري متكامل عبر قطاعات المقاولات، التصنيع، التعليم، الزراعة الحيوية، ومجالات أخرى.
+            </p>
+
+            <div class="home__cta-group">
+              <a href="#projects" class="button button--glow">
+                <span data-i18n="hero.ctaProjects">استعرض أعمالي</span>
+                <i class="ri-sparkling-2-line"></i>
+              </a>
+              <a href="assets/docs/Manar_Mostafa_CV.pdf" target="_blank" rel="noopener" class="button button--ghost" id="hero-cv-btn">
+                <span data-i18n="hero.ctaCv">السيرة الذاتية</span>
+                <i class="ri-file-pdf-2-line"></i>
+              </a>
+            </div>
+
+            <div class="home__social">
+              <a href="https://wa.me/201149626530" class="home__social-link" target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp">
+                <i class="ri-whatsapp-line"></i>
+              </a>
+              <a href="mailto:manarqinawy@gmail.com" class="home__social-link" aria-label="Email" title="Email">
+                <i class="ri-mail-line"></i>
+              </a>
+              <a href="https://www.linkedin.com/in/manar-mostafa-7413a930a" class="home__social-link" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn">
+                <i class="ri-linkedin-box-line"></i>
+              </a>
+              <a href="https://drive.google.com/drive/folders/1BV9ZYjqql-927MR2kR2eCoZwzkLVLYKp?usp=drive_link" class="home__social-link" target="_blank" rel="noopener" aria-label="Portfolio Drive" title="Drive Portfolio">
+                <i class="ri-folder-image-line"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Visual Stage Side -->
+          <div class="home__visual reveal">
+            <div class="portrait-stage">
+              <div class="portrait-blob"></div>
+
+              <!-- Manar Cutout Portrait directly on site background -->
+              <div class="portrait-card">
+                <img
+                  src="assets/img/manar-cutout.png"
+                  alt="Manar Mostafa"
+                  class="portrait-img"
+                />
+              </div>
+
+              <!-- Floating Interactive Navigation Badges -->
+              <a href="#projects" class="float-badge float-badge--top float-badge--btn" data-jump-filter="all">
+                <div class="float-badge__icon">
+                  <i class="ri-palette-line"></i>
+                </div>
+                <div>
+                  <strong data-i18n="hero.badge1Title">هوية وتصميم</strong>
+                  <span data-i18n="hero.badge1Sub">Branding &amp; Packaging</span>
+                </div>
+                <i class="ri-arrow-right-up-line float-badge__arrow" aria-hidden="true"></i>
+              </a>
+
+              <a href="#results" class="float-badge float-badge--bottom float-badge--btn">
+                <div class="float-badge__icon float-badge__icon--pink">
+                  <i class="ri-line-chart-line"></i>
+                </div>
+                <div>
+                  <strong data-i18n="hero.badge2Title">نمو وحملات</strong>
+                  <span data-i18n="hero.badge2Sub">Social Media Growth</span>
+                </div>
+                <i class="ri-arrow-right-up-line float-badge__arrow" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== ABOUT SECTION ========== -->
+    <section class="about section" id="about">
+      <div class="about__container container">
+        <div class="about__grid">
+          <div class="about__visual reveal">
+            <div class="about__card-frame">
+              <div class="about__blob"></div>
+              <div class="about__stats-grid">
+                <div class="stat-box">
+                  <span class="stat-box__num" dir="ltr" data-i18n="about.stat1Num">+3</span>
+                  <span class="stat-box__label" data-i18n="about.stat1Label">سنوات خبرة</span>
+                </div>
+                <div class="stat-box">
+                  <span class="stat-box__num" dir="ltr" data-i18n="about.stat2Num">+300</span>
+                  <span class="stat-box__label" data-i18n="about.stat2Label">تصميم إبداعي منشور</span>
+                </div>
+                <div class="stat-box stat-box--wide">
+                  <span class="stat-box__num" dir="ltr" data-i18n="about.stat3Num">+13</span>
+                  <span class="stat-box__label" data-i18n="about.stat3Label">عملاء وبراندات في مصر والسعودية عبر مجالات متنوعة</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="about__content reveal">
+            <h2 class="section__title section__title--start">
+              <span class="accent-text" data-i18n="about.titleAccent">المحتوى البصري</span>
+              <span data-i18n="about.titleRest">وإدارة الصفحات باحترافية</span>
+            </h2>
+
+            <p class="about__description" data-i18n="about.p1">
+              أتخصص في تصميم الجرافيك، الهويات البصرية، وعبوات المنتجات، إلى جانب إدارة صفحات السوشيال ميديا وتحويل المحتوى إلى Visual Content متكامل.
+            </p>
+            <p class="about__description" data-i18n="about.p2">
+              كما أقدم بالتعاون مع فريقي خدمة إدارة رقمية متكاملة للمشاريع تشمل الاستراتيجية، كتابة المحتوى، التصميم، التصوير، المونتاج، والإدارة الكاملة.
+            </p>
+
+            <div class="about__actions">
+              <a href="#contact" class="button button--glow">
+                <span data-i18n="about.cta">تحميل الـ CV</span>
+                <i class="ri-download-2-line"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PROJECTS SHOWCASE ========== -->
+    <section class="projects section" id="projects">
+      <div class="container">
+        <div class="section__header reveal">
+          <h2 class="section__title">
+            <span data-i18n="projects.titlePrefix">مختارات من</span>
+            <span class="accent-text" data-i18n="projects.titleAccent">أعمالي وحملاتي</span>
+          </h2>
+          <p class="section__subtitle" data-i18n="projects.subtitle">
+            تصفحي الأعمال حسب التخصص، واضغطي على أي مشروع لعرض التفاصيل والنتائج.
+          </p>
+        </div>
+
+        <!-- Category Filters -->
+        <div class="projects__filters reveal" role="tablist" aria-label="Project categories">
+          <button class="filter-pill is-active" data-filter="all" type="button" data-i18n="projects.filterAll">
+            الكل
+          </button>
+          <button class="filter-pill" data-filter="branding" type="button" data-i18n="projects.filterBranding">
+            هوية وباكدجنج
+          </button>
+          <button class="filter-pill" data-filter="social" type="button" data-i18n="projects.filterSocial">
+            سوشيال ميديا
+          </button>
+          <button class="filter-pill" data-filter="marketing" type="button" data-i18n="projects.filterMarketing">
+            حملات وتسويق
+          </button>
+        </div>
+
+        <!-- Projects Grid (Rendered dynamically from i18n.js) -->
+        <div class="projects__grid" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- ========== RESULTS & CONTENT SHOWCASE ========== -->
+    <section class="results section" id="results">
+      <div class="container">
+        <div class="section__header reveal">
+          <h2 class="section__title">
+            <span class="accent-text" data-i18n="results.titleAccent">نتائج الصفحات</span>
+            <span data-i18n="results.titleRest">والمحتوى البصري</span>
+          </h2>
+          <p class="section__subtitle" data-i18n="results.subtitle">
+            مساحة مخصصة لنماذج تحويل المحتوى إلى Visual Content، تنسيق وإدارة الصفحات، وأرقام التفاعل اللي هترفع قريباً.
+          </p>
+        </div>
+
+        <div class="results__grid" id="results-grid"></div>
+      </div>
+    </section>
+
+    <!-- ========== EXPERIENCE & EDUCATION TIMELINE ========== -->
+    <section class="work section" id="experience">
+      <div class="container">
+        <div class="section__header reveal">
+          <h2 class="section__title">
+            <span class="accent-text" data-i18n="work.titleAccent">مسيرتي</span>
+            <span data-i18n="work.titleRest">المهنية والأكاديمية</span>
+          </h2>
+        </div>
+
+        <!-- Segmented Tab Switcher -->
+        <div class="work__tabs-wrap reveal">
+          <div class="work__tabs" role="tablist">
+            <button class="work__tab is-active" data-tab="experience" type="button">
+              <i class="ri-briefcase-4-line"></i>
+              <span data-i18n="work.tabExp">الخبرات العملية</span>
+            </button>
+            <button class="work__tab" data-tab="education" type="button">
+              <i class="ri-graduation-cap-line"></i>
+              <span data-i18n="work.tabEdu">التعليم والتدريب</span>
+            </button>
+            <button class="work__tab" data-tab="volunteering" type="button">
+              <i class="ri-hand-heart-line"></i>
+              <span data-i18n="work.tabVol">التطوع والقيادة</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Timeline Panels -->
+        <div class="work__content">
+          <div class="timeline is-active" id="tab-experience"></div>
+          <div class="timeline" id="tab-education"></div>
+          <div class="timeline" id="tab-volunteering"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SERVICES & TOOLS ACCORDION ========== -->
+    <section class="services section" id="services">
+      <div class="container">
+        <div class="section__header reveal">
+          <h2 class="section__title">
+            <span data-i18n="services.titlePrefix">ماذا</span>
+            <span class="accent-text" data-i18n="services.titleAccent">أقدم لك؟</span>
+          </h2>
+        </div>
+
+        <div class="services__grid" id="services-grid"></div>
+      </div>
+    </section>
+
+    <!-- ========== TESTIMONIALS MARQUEE ========== -->
+    <section class="testimonials section" id="testimonials">
+      <div class="container">
+        <div class="section__header reveal">
+          <h2 class="section__title">
+            <span class="accent-text" data-i18n="testimonials.titleAccent">آراء العملاء</span>
+            <span data-i18n="testimonials.titleRest">وشركاء النجاح</span>
+          </h2>
+        </div>
+      </div>
+
+      <div class="marquee-wrapper reveal">
+        <div class="marquee-track" id="marquee-row-1"></div>
+        <div class="marquee-track marquee-track--reverse" id="marquee-row-2"></div>
+      </div>
+    </section>
+
+    <!-- ========== CONTACT SECTION ========== -->
+    <section class="contact section" id="contact">
+      <div class="container">
+        <div class="contact__hero reveal">
+          <span class="contact__eyebrow" data-i18n="contact.eyebrow">لنبني شيئاً مبهراً معاً</span>
+          <h2 class="section__title">
+            <span data-i18n="contact.titlePrefix">احكيلي عن</span>
+            <span class="accent-text" data-i18n="contact.titleAccent">مشروعك القادم</span>
+          </h2>
+
+          <div class="contact__cta-row">
+            <button class="button button--glow" id="copy-email-btn" type="button">
+              <span id="copy-email-text" data-i18n="contact.copyBtn">نسخ الإيميل</span>
+              <i class="ri-file-copy-line" id="copy-email-icon"></i>
+            </button>
+          </div>
+        </div>
+
+        <div class="contact__grid reveal">
+          <!-- Info -->
+          <div class="contact__box">
+            <h3 class="contact__box-title" data-i18n="contact.infoTitle">معلومات التواصل</h3>
+            <p class="contact__info-item">
+              <i class="ri-mail-send-line"></i>
+              <span id="contact-email-display">manarqinawy@gmail.com</span>
+            </p>
+            <p class="contact__info-item">
+              <i class="ri-phone-line"></i>
+              <a href="tel:+201149626530" dir="ltr">(+20) 01149626530</a>
+            </p>
+            <p class="contact__info-item">
+              <i class="ri-map-pin-2-line"></i>
+              <span data-i18n="contact.location">6 أكتوبر، الجيزة، مصر</span>
+            </p>
+          </div>
+
+          <!-- Social Profiles -->
+          <div class="contact__box">
+            <h3 class="contact__box-title" data-i18n="contact.socialTitle">حساباتي المهنية</h3>
+            <div class="contact__links">
+              <a href="https://www.linkedin.com/in/manar-mostafa-7413a930a" class="contact__link" target="_blank" rel="noopener">
+                <span>LinkedIn</span>
+                <i class="ri-arrow-right-up-line"></i>
+              </a>
+              <a href="https://drive.google.com/drive/folders/1BV9ZYjqql-927MR2kR2eCoZwzkLVLYKp?usp=drive_link" class="contact__link" target="_blank" rel="noopener">
+                <span data-i18n="contact.drivePortfolio">معرض الأعمال (Google Drive)</span>
+                <i class="ri-arrow-right-up-line"></i>
+              </a>
+              <a href="assets/docs/Manar_Mostafa_CV.pdf" class="contact__link" target="_blank" rel="noopener">
+                <span data-i18n="contact.cvPdf">السيرة الذاتية (PDF)</span>
+                <i class="ri-file-pdf-2-line"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Direct Chat -->
+          <div class="contact__box">
+            <h3 class="contact__box-title" data-i18n="contact.directTitle">تواصل مباشر</h3>
+            <div class="contact__links">
+              <a href="https://wa.me/201149626530" class="contact__link" target="_blank" rel="noopener">
+                <span>WhatsApp</span>
+                <i class="ri-whatsapp-line"></i>
+              </a>
+              <a href="tel:+201149626530" class="contact__link">
+                <span data-i18n="contact.callMe">اتصال هاتفي</span>
+                <i class="ri-phone-line"></i>
+              </a>
+              <a href="mailto:manarqinawy@gmail.com" class="contact__link">
+                <span data-i18n="contact.sendEmail">إرسال بريد إلكتروني</span>
+                <i class="ri-mail-line"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container footer__container">
+      <p class="footer__copy">
+        <span data-i18n="footer.rights">جميع الحقوق محفوظة لـ</span>
+        <span class="accent-text" data-i18n="brand.name">منار</span>
+        <span>&copy; <span id="footer-year"></span></span>
+      </p>
+    </div>
+  </footer>
+
+  <!-- ================= PROJECT CASE STUDY MODAL ================= -->
+  <div class="modal" id="project-modal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal__backdrop" id="modal-backdrop"></div>
+    <div class="modal__dialog" id="modal-dialog">
+      <button class="modal__close" id="modal-close" type="button" aria-label="Close modal">
+        <i class="ri-close-line"></i>
+      </button>
+      <div class="modal__body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- ================= FULLSCREEN IMAGE LIGHTBOX ================= -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="lightbox__backdrop" id="lightbox-backdrop"></div>
+    <button class="lightbox__close" id="lightbox-close" type="button" aria-label="Close image">
+      <i class="ri-close-line"></i>
+    </button>
+    <button class="lightbox__nav lightbox__nav--prev" id="lightbox-prev" type="button" aria-label="Previous image">
+      <i class="ri-arrow-left-s-line"></i>
+    </button>
+    <div class="lightbox__stage">
+      <img src="" alt="" class="lightbox__img" id="lightbox-img" />
+      <div class="lightbox__counter" id="lightbox-counter"></div>
+    </div>
+    <button class="lightbox__nav lightbox__nav--next" id="lightbox-next" type="button" aria-label="Next image">
+      <i class="ri-arrow-right-s-line"></i>
+    </button>
+  </div>
+
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
